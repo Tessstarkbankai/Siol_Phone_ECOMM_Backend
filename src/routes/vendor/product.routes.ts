@@ -143,27 +143,7 @@ vendorProductRouter.get(
   asyncHandler(async (_req: Request, res: Response) => {
     const distinctBrands = await Product.distinct("brand");
     const defaultBrands = [
-      "Apple",
-      "Samsung",
-      "Google",
-      "OnePlus",
-      "Xiaomi",
-      "Nothing",
-      "ASUS",
-      "Anker",
-      "Baseus",
-      "Sony",
-      "Motorola",
-      "Vivo",
-      "Realme",
-      "Dell",
-      "HP",
-      "Lenovo",
-      "Boat",
-      "Noise",
-      "Bose",
-      "JBL",
-      "Logitech",
+      "Siol",
     ];
     const combined = Array.from(
       new Set([...defaultBrands, ...distinctBrands.filter(Boolean)]),
