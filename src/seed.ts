@@ -134,23 +134,23 @@ async function seedDatabase() {
   console.log("Seeding Video Reels...");
   await Video.insertMany([
     {
-      title: "iPhone 16 Pro Max 4K 120fps Cinematic Test",
+      title: "SiOL 16 Pro Max 4K 120fps Cinematic Test",
       videoUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
       videoPublicId: "reel_1",
-      caption: "A18 Pro Camera Review",
+      caption: "SiOL Pro Camera Review",
       status: "active",
       createdBy: adminUser._id,
     },
     {
-      title: "Galaxy S25 Ultra 100x Space Zoom & AI Astrophotography",
+      title: "SiOL S25 Ultra 100x Space Zoom & AI Astrophotography",
       videoUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
       videoPublicId: "reel_2",
-      caption: "Galaxy AI Zoom Test",
+      caption: "SiOL AI Zoom Test",
       status: "active",
       createdBy: adminUser._id,
     },
     {
-      title: "Galaxy Z Fold6 Multitasking & S-Pen Experience",
+      title: "SiOL Z Fold6 Multitasking & Stylus Experience",
       videoUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
       videoPublicId: "reel_3",
       caption: "Dual Display Productivity",
@@ -158,15 +158,15 @@ async function seedDatabase() {
       createdBy: adminUser._id,
     },
     {
-      title: "Pixel 9 Pro XL Gemini Live & Magic Audio Eraser",
+      title: "SiOL 9 Pro XL Live & Magic Audio Eraser",
       videoUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
       videoPublicId: "reel_4",
-      caption: "Google Tensor G4 AI",
+      caption: "SiOL Tensor G4 AI",
       status: "active",
       createdBy: adminUser._id,
     },
     {
-      title: "OnePlus 13 120Hz Ray Tracing Gaming Benchmark",
+      title: "SiOL 13 120Hz Ray Tracing Gaming Benchmark",
       videoUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
       videoPublicId: "reel_5",
       caption: "Snapdragon 8 Elite 6000mAh",
@@ -177,13 +177,13 @@ async function seedDatabase() {
 
   console.log("Seeding Products with 4 Spotlight Innovations...");
   await Product.insertMany([
-    // Spotlight 1: Apple iPhone 16 Pro Max
+    // Spotlight 1: SiOL 16 Pro Max
     {
-      title: "Apple iPhone 16 Pro Max Titanium 5G",
+      title: "SiOL 16 Pro Max Titanium 5G",
       description:
-        "Titanium. So strong. So light. So Pro. Featuring the groundbreaking A18 Pro chip, 48MP Fusion Camera with Camera Control button, and 4K 120 fps Dolby Vision recording.",
+        "Titanium. So strong. So light. So Pro. Featuring the groundbreaking SiOL Pro chip, 48MP Fusion Camera with Camera Control button, and 4K 120 fps Dolby Vision recording.",
       category: flagshipCat._id,
-      brand: "Apple",
+      brand: "SiOL",
       price: 144900,
       salePercentage: 10,
       isSpotlight: true,
@@ -194,24 +194,24 @@ async function seedDatabase() {
       images: [
         {
           url: "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=800&q=80",
-          publicId: "prod_iphone16promax_1",
+          publicId: "prod_siol16promax_1",
           isCover: true,
         },
         {
           url: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=800&q=80",
-          publicId: "prod_iphone16promax_2",
+          publicId: "prod_siol16promax_2",
           isCover: false,
         },
       ],
       createdBy: adminUser._id,
     },
-    // Spotlight 2: Samsung Galaxy S25 Ultra
+    // Spotlight 2: SiOL S25 Ultra
     {
-      title: "Samsung Galaxy S25 Ultra 5G AI Flagship",
+      title: "SiOL S25 Ultra 5G AI Flagship",
       description:
-        "Galaxy AI is here. Powered by Snapdragon 8 Elite for Galaxy, 200MP Quad Telephoto camera with 100x Space Zoom, built-in S-Pen, and Grade 5 Titanium frame with Corning Gorilla Armor.",
+        "SiOL AI is here. Powered by Snapdragon 8 Elite, 200MP Quad Telephoto camera with 100x Space Zoom, built-in Stylus, and Grade 5 Titanium frame with Corning Gorilla Armor.",
       category: flagshipCat._id,
-      brand: "Samsung",
+      brand: "SiOL",
       price: 129999,
       salePercentage: 12,
       isSpotlight: true,
@@ -228,13 +228,13 @@ async function seedDatabase() {
       ],
       createdBy: adminUser._id,
     },
-    // Spotlight 3: Samsung Galaxy Z Fold6
+    // Spotlight 3: SiOL Z Fold6
     {
-      title: "Samsung Galaxy Z Fold6 5G AI Dual Screen",
+      title: "SiOL Z Fold6 5G AI Dual Screen",
       description:
-        "Ultra-slim foldable with 7.6-inch Dynamic AMOLED 2X main display, ray-tracing gaming performance, Circle to Search with Google, and Armor Aluminum hinge durability.",
+        "Ultra-slim foldable with 7.6-inch Dynamic AMOLED 2X main display, ray-tracing gaming performance, Circle to Search, and Armor Aluminum hinge durability.",
       category: foldablesCat._id,
-      brand: "Samsung",
+      brand: "SiOL",
       price: 164999,
       salePercentage: 15,
       isSpotlight: true,
@@ -251,13 +251,13 @@ async function seedDatabase() {
       ],
       createdBy: adminUser._id,
     },
-    // Spotlight 4: Google Pixel 9 Pro XL
+    // Spotlight 4: SiOL 9 Pro XL
     {
-      title: "Google Pixel 9 Pro XL 5G AI Studio",
+      title: "SiOL 9 Pro XL 5G AI Studio",
       description:
-        "Engineered by Google, designed for Gemini AI. Google Tensor G4 processor, pro triple camera system with Super Res Zoom 30x, Magic Editor, and 7 years of OS & security updates.",
+        "Engineered by SiOL, designed for SiOL AI. Tensor G4 processor, pro triple camera system with Super Res Zoom 30x, Magic Editor, and 7 years of OS & security updates.",
       category: cameraCat._id,
-      brand: "Google",
+      brand: "SiOL",
       price: 124999,
       salePercentage: 14,
       isSpotlight: true,
@@ -268,7 +268,7 @@ async function seedDatabase() {
       images: [
         {
           url: "https://images.unsplash.com/photo-1511707171634-5f897ff02560?auto=format&fit=crop&w=800&q=80",
-          publicId: "prod_pixel9pro_1",
+          publicId: "prod_siol9pro_1",
           isCover: true,
         },
       ],
@@ -276,11 +276,11 @@ async function seedDatabase() {
     },
     // Catalogue Products
     {
-      title: "OnePlus 13 5G Flagship Killer Snapdragon 8 Elite",
+      title: "SiOL 13 5G Flagship Snapdragon 8 Elite",
       description:
-        "Extreme performance with Snapdragon 8 Elite, 6000mAh Glacier Battery, 100W SUPERVOOC + 50W AIRVOOC, Hasselblad 50MP Triple Master Camera, and 2K 120Hz ProXDR display.",
+        "Extreme performance with Snapdragon 8 Elite, 6000mAh Glacier Battery, 100W SUPERVOOC + 50W AIRVOOC, 50MP Triple Master Camera, and 2K 120Hz ProXDR display.",
       category: perfCat._id,
-      brand: "OnePlus",
+      brand: "SiOL",
       price: 69999,
       salePercentage: 10,
       isSpotlight: false,
@@ -298,11 +298,11 @@ async function seedDatabase() {
       createdBy: adminUser._id,
     },
     {
-      title: "Nothing Phone (2a) Plus 5G Transparent Edition",
+      title: "SiOL Phone (2a) Plus 5G Transparent Edition",
       description:
-        "Iconic Glyph Interface with custom LED glyph patterns, MediaTek Dimensity 7350 Pro 5G processor, dual 50MP studio cameras, and clean Nothing OS 2.6.",
+        "Iconic Glyph Interface with custom LED glyph patterns, MediaTek Dimensity 7350 Pro 5G processor, dual 50MP studio cameras, and clean SiOL OS.",
       category: perfCat._id,
-      brand: "Nothing",
+      brand: "SiOL",
       price: 27999,
       salePercentage: 18,
       isSpotlight: false,
@@ -313,18 +313,18 @@ async function seedDatabase() {
       images: [
         {
           url: "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=800&q=80",
-          publicId: "prod_nothing2a_1",
+          publicId: "prod_siol2a_1",
           isCover: true,
         },
       ],
       createdBy: adminUser._id,
     },
     {
-      title: "Xiaomi 15 Ultra 5G Leica Quad Camera Co-Engineered",
+      title: "SiOL 15 Ultra 5G Quad Camera Co-Engineered",
       description:
-        "1-inch Sony LYT-900 primary sensor with 200MP periscope telephoto, Snapdragon 8 Elite, 90W wired + 80W wireless hyper-charging, and Quad-curved WQHD+ AMOLED.",
+        "1-inch primary sensor with 200MP periscope telephoto, Snapdragon 8 Elite, 90W wired + 80W wireless hyper-charging, and Quad-curved WQHD+ AMOLED.",
       category: cameraCat._id,
-      brand: "Xiaomi",
+      brand: "SiOL",
       price: 99999,
       salePercentage: 15,
       isSpotlight: false,
@@ -335,18 +335,18 @@ async function seedDatabase() {
       images: [
         {
           url: "https://images.unsplash.com/photo-1567581935884-3349723552ca?auto=format&fit=crop&w=800&q=80",
-          publicId: "prod_xiaomi15_1",
+          publicId: "prod_siol15_1",
           isCover: true,
         },
       ],
       createdBy: adminUser._id,
     },
     {
-      title: "ASUS ROG Phone 9 Pro 185Hz Esports Gaming Phone",
+      title: "SiOL ROG Phone 9 Pro 185Hz Esports Gaming Phone",
       description:
-        "The ultimate gaming weapon: 185Hz LTPO AMOLED, Snapdragon 8 Elite with GameCool 9 active cooling, programmable AniMe Vision LED back matrix, and AirTrigger ultrasonic controls.",
+        "The ultimate gaming weapon: 185Hz LTPO AMOLED, Snapdragon 8 Elite with active cooling, programmable LED back matrix, and AirTrigger ultrasonic controls.",
       category: gamingCat._id,
-      brand: "ASUS",
+      brand: "SiOL",
       price: 109999,
       salePercentage: 8,
       isSpotlight: false,
@@ -364,11 +364,11 @@ async function seedDatabase() {
       createdBy: adminUser._id,
     },
     {
-      title: "Apple AirPods Pro (2nd Gen) with MagSafe Case (USB-C)",
+      title: "SiOL Buds Pro (2nd Gen) with MagSafe Case (USB-C)",
       description:
         "Up to 2x more Active Noise Cancellation, Adaptive Audio, Transparency mode, Personalized Spatial Audio with dynamic head tracking, and IP54 dust, sweat, and water resistance.",
       category: audioCat._id,
-      brand: "Apple",
+      brand: "SiOL",
       price: 24900,
       salePercentage: 12,
       isSpotlight: false,
@@ -379,18 +379,18 @@ async function seedDatabase() {
       images: [
         {
           url: "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&w=800&q=80",
-          publicId: "prod_airpodspro_1",
+          publicId: "prod_siolbudspro_1",
           isCover: true,
         },
       ],
       createdBy: adminUser._id,
     },
     {
-      title: "Samsung Galaxy Watch Ultra 47mm LTE Titanium",
+      title: "SiOL Watch Ultra 47mm LTE Titanium",
       description:
         "Grade 4 Titanium cushion design, 100-hour battery life in power save mode, Dual-Frequency GPS (L1+L5), Siren alarm, water resistance up to 10 ATM / 100m, and AI Energy Score.",
       category: watchesCat._id,
-      brand: "Samsung",
+      brand: "SiOL",
       price: 59999,
       salePercentage: 17,
       isSpotlight: false,
@@ -408,11 +408,11 @@ async function seedDatabase() {
       createdBy: adminUser._id,
     },
     {
-      title: "Anker MagGo 3-in-1 Qi2 15W Fast Wireless Charging Station",
+      title: "SiOL MagGo 3-in-1 Qi2 15W Fast Wireless Charging Station",
       description:
-        "Officially certified Qi2 15W ultra-fast wireless charging stand for iPhone 16/15/14, Apple Watch Series 10/Ultra, and AirPods. Foldable travel-ready aerospace aluminum construction.",
+        "Officially certified Qi2 15W ultra-fast wireless charging stand for SiOL smartphones, watches, and earbuds. Foldable travel-ready aerospace aluminum construction.",
       category: magsafeCat._id,
-      brand: "Anker",
+      brand: "SiOL",
       price: 8999,
       salePercentage: 20,
       isSpotlight: false,
@@ -423,18 +423,18 @@ async function seedDatabase() {
       images: [
         {
           url: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80",
-          publicId: "prod_anker3in1_1",
+          publicId: "prod_siol3in1_1",
           isCover: true,
         },
       ],
       createdBy: adminUser._id,
     },
     {
-      title: "Baseus 140W GaN Pro 4-Port Multi-Device Turbo Fast Charger",
+      title: "SiOL 140W GaN Pro 4-Port Multi-Device Turbo Fast Charger",
       description:
-        "Next-generation Gallium Nitride (GaN 5) technology with 3x USB-C and 1x USB-A ports. Powers MacBook Pro, iPhone 16 Pro, Galaxy S25 Ultra, and iPad simultaneously at full speeds.",
+        "Next-generation Gallium Nitride (GaN 5) technology with 3x USB-C and 1x USB-A ports. Powers SiOL smartphones, tablets, and laptops simultaneously at full speeds.",
       category: chargersCat._id,
-      brand: "Baseus",
+      brand: "SiOL",
       price: 5499,
       salePercentage: 25,
       isSpotlight: false,
@@ -445,7 +445,7 @@ async function seedDatabase() {
       images: [
         {
           url: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80",
-          publicId: "prod_baseus140w_1",
+          publicId: "prod_siol140w_1",
           isCover: true,
         },
       ],
@@ -453,7 +453,7 @@ async function seedDatabase() {
     },
   ]);
 
-  console.log("Database seeded successfully with authentic Apple & Samsung inspired flagship mobile phone inventory! 🚀");
+  console.log("Database seeded successfully with authentic SiOL flagship mobile phone inventory! 🚀");
   await mongoose.disconnect();
 }
 
