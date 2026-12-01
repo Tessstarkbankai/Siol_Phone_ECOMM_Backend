@@ -137,19 +137,11 @@ vendorProductRouter.post(
   }),
 );
 
-// Get all distinct brands for vendors
+// SiOL is the only brand offered to vendors
 vendorProductRouter.get(
   "/brands",
   asyncHandler(async (_req: Request, res: Response) => {
-    const distinctBrands = await Product.distinct("brand");
-    const defaultBrands = [
-      "Siol",
-    ];
-    const combined = Array.from(
-      new Set([...defaultBrands, ...distinctBrands.filter(Boolean)]),
-    ).sort((a, b) => a.localeCompare(b));
-
-    res.json(ok(combined));
+    res.json(ok(["SiOL"]));
   }),
 );
 
